@@ -18,6 +18,7 @@
 | 오류 처리 | `claude/flow/errors.md` |
 | 채점 / 정답 노출 검사 | `claude/flow/forbidden.md` |
 | 누가 무엇을 맡나 | `claude/team/roles.md` |
+| 교수님 시뮬레이터(agentic-an-sim) 통합 — 설계 단계 · 구현 전 | `claude/team/handover-sim-merge.md` |
 | 설계 이유가 궁금할 때만 | `claude/rationale/<같은 이름>.md` |
 
 `claude/` 전체를 한 번에 읽지 않는다.
