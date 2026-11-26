@@ -46,6 +46,7 @@ spec에는 "무엇을/하지 말 것"만 있고 "왜"는 없다. spec의 규칙�
 | 파일 | 내용 |
 |---|---|
 | `build/extract.md` | **서버별 추출 대상 코드** — 어느 함수를 어디로, 무엇을 고치나 |
+| `build/setup.md` | **새 PC 설치 안내** — Python 3.10 · `.venv310` · 모델 CRLF 복구 · 검사 7종 · CLI 로그인 · 기준값 |
 | `build/runtime.md` | 프로세스 구성 · 저장소 레이아웃 · 기술 스택 (Python 3.10 / TF 2.15.1) |
 | `build/store.md` | **실행 생명주기** · `runs/{run_id}/` · decisions · reliability · truth · vendors |
 | `build/formulas.md` | 내재적 신뢰도 · 경험적 신뢰도(EMA + 축소) · 도구 설명 수위 |
@@ -79,7 +80,7 @@ spec에는 "무엇을/하지 말 것"만 있고 "왜"는 없다. spec의 규칙�
 - **한 서버 작업** → `spec/common.md` + 해당 `spec/<server>.md`. 다른 서버는 열지 않는다.
 - **에이전트 루프 작성** → `spec/tools.md`(호출 순서) + `flow/loop.md` + `flow/data-chain.md`.
 - **채점기(`eval/score.py`)** → `flow/forbidden.md` + `spec/audit.md`의 `get_metrics` + `spec/feedback.md`.
-- **환경 세팅** → `build/runtime.md` + `build/step0.md`.
+- **환경 세팅** → `build/setup.md` 부터. 구성 설명은 `build/runtime.md` + `build/step0.md`.
 - **"왜 이렇게?"** → 그때만 `rationale/`.
 - 전체를 한 번에 읽지 않는다.
 

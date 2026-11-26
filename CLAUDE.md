@@ -11,6 +11,7 @@
 | 도구 이름·순서 확인 | `claude/spec/tools.md` |
 | 서버 하나 구현/수정 | `claude/spec/common.md` + `claude/spec/<observe\|policy\|market\|audit\|feedback>.md` |
 | 에이전트 루프 | `claude/spec/tools.md` + `claude/flow/loop.md` + `claude/flow/data-chain.md` |
+| 새 PC 설치 · 첫 실행 | `claude/build/setup.md` |
 | 환경 세팅 · 구현 순서 | `claude/build/runtime.md` + `claude/build/step0.md` + `claude/build/order.md` |
 | 저장 경로 · 실행 생명주기 | `claude/build/store.md` |
 | 신뢰도 산출식 | `claude/build/formulas.md` |
