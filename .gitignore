@@ -59,3 +59,7 @@ results/orchestration_*.png
 *.log
 .pytest_cache/
 .ipynb_checkpoints/
+
+# 비밀값
+.env
+**/.env
